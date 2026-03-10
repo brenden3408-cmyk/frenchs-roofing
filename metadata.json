@@ -1,0 +1,5 @@
+{
+  "name": "French's Roofing Co.",
+  "description": "Roofing services in Burlington, ON — replacements, repairs, and storm damage. 4.9-star rated, locally owned and operated.",
+  "requestFramePermissions": ["geolocation"]
+}
